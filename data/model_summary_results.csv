@@ -1,0 +1,14 @@
+Metric,Value
+Bore [m],0.6
+Stroke [m],2.79
+Selected speed [rpm],103.0
+Mean piston speed [m/s],9.579
+Max piston speed [m/s],15.652
+Max cylinder pressure [bar],183.619
+L1 MEP reference [bar],21.0
+Max ring normal pressure [bar],19.862
+Max ring normal force [kN],56.158
+Max friction force [kN],6.739
+Max friction power [kW],35.794
+Mean friction power [kW],6.701
+Max wear-risk angle [deg],0.0

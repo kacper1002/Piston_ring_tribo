@@ -1,0 +1,26 @@
+parameter                   , value                     , unit    , type                  , why_needed
+engine_type                 , Everllence B&W G60ME-C10.5, -       , public_reference      , Reference engine family
+cycle_type                  , two-stroke                , -       , public_reference      , Model one 0-360 degree cycle
+bore                        , 0.600                     , m       , public_reference      , Cylinder/ring diameter and pressure area
+stroke                      , 2.790                     , m       , public_reference      , Piston travel and crank radius
+speed_min                   , 72                        , rpm     , public_reference      , Public layout speed range
+speed_max                   , 103                       , rpm     , public_reference      , Public layout speed range
+selected_speed              , 103                       , rpm     , model_choice          , Representative L1/rated operating point
+L1_MEP                      , 21.0                      , bar     , public_reference      , Sanity check for engine load
+power_per_cylinder_L1       , 2840                      , kW/cyl  , public_reference      , Scale/context of one cylinder
+example_cylinder_count      , 6                         , -       , model_choice          , Representative engine configuration
+example_engine_power_L1     , 17040                     , kW      , public_reference      , Scale/context
+oil_kinematic_viscosity_100C, 20                        , cSt     , guide_based_assumption, Simplified oil viscosity input
+oil_density                 , 900                       , kg/m3   , assumption            , Convert kinematic to dynamic viscosity
+oil_dynamic_viscosity       , 0.018                     , Pa*s    , assumption            , Stribeck-style lubrication parameter
+conrod_ratio                , 3.5                       , -       , assumption            , Crank-slider kinematics
+crank_radius                , 1.395                     , m       , derived               , stroke/2
+conrod_length               , 4.8825                    , m       , derived               , conrod_ratio*crank_radius
+peak_cylinder_pressure      , 160                       , bar     , assumption            , Synthetic pressure curve
+peak_pressure_angle         , 8                         , deg_ATDC, assumption            , Synthetic combustion timing
+mechanical_ring_pressure    , 1.5                       , bar     , assumption            , Baseline ring tension
+gas_loading_factor          , 0.10                      , -       , assumption            , Pressure contribution to ring loading
+ring_width                  , 0.015                     , m       , assumption            , Ring-liner contact area
+friction_boundary           , 0.12                      , -       , assumption            , Friction coefficient in boundary regime
+friction_mixed              , 0.06                      , -       , assumption            , Friction coefficient in mixed regime
+friction_hydrodynamic       , 0.015                     , -       , assumption            , Friction coefficient in hydrodynamic regime
