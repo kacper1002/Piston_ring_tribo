@@ -1,0 +1,13 @@
+case_group,case_name,max_ring_normal_force_kN,max_friction_power_kW,mean_friction_power_kW,boundary_fraction_percent,max_wear_angle_deg
+Peak pressure,Peak pressure = 140 bar,51.22,33.27,6.49,22.2,0.0
+Peak pressure,Peak pressure = 160 bar,56.86,36.16,6.73,22.4,0.0
+Peak pressure,Peak pressure = 180 bar,62.5,39.11,6.97,22.6,0.0
+Oil viscosity,Oil viscosity = 15 cSt,56.86,36.16,6.73,22.4,0.0
+Oil viscosity,Oil viscosity = 20 cSt,56.86,36.16,6.73,22.4,0.0
+Oil viscosity,Oil viscosity = 25 cSt,56.86,36.16,6.73,22.4,0.0
+Gas loading factor,Gas loading factor = 0.05,30.55,19.95,3.35,19.1,0.0
+Gas loading factor,Gas loading factor = 0.1,56.86,36.16,6.73,22.4,0.0
+Gas loading factor,Gas loading factor = 0.15,83.17,52.42,10.21,24.8,0.36
+Engine speed,Engine speed = 72 rpm,56.86,25.28,4.7,22.4,0.0
+Engine speed,Engine speed = 85 rpm,56.86,29.84,5.55,22.4,0.0
+Engine speed,Engine speed = 103 rpm,56.86,36.16,6.73,22.4,0.0
